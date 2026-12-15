@@ -20,7 +20,7 @@
 <body>
   <h1>Privacy Policy — Tabata Core</h1>
   <p class="meta"><strong>Effective date:</strong> 21 May 2026<br>
-  <strong>Last updated:</strong> 14 November 2026</p>
+  <strong>Last updated:</strong> 15 December 2026</p>
 
   <p>This Privacy Policy explains how <strong>Tabata Core</strong> (Android package <code>com.tabatacore.app</code>) handles information when you install or use the app from <strong>Google Play</strong>. It applies wherever the app is listed, including in the European Economic Area (EEA), the United Kingdom, and other countries.</p>
   <p>How you may use the app is in the <a href="terms.html">Terms of Service</a>. <strong>You are responsible for how you use Tabata Core</strong>, including which exercises and plans you follow, any structured training you build from a template, the health numbers you type in, the devices you pair, and the files you export or share. This policy explains information only. It does not supervise your training.</p>
@@ -78,6 +78,7 @@
   <p>This data is sent <strong>peer-to-peer over Bluetooth</strong> between your phone and watch. We do <strong>not</strong> operate StopWatch servers and do <strong>not</strong> receive this data. The watch may store its own local settings. BLE is used only for companion sync, <strong>not for location</strong>.</p>
   <p>Sync is <strong>optional</strong> and <strong>user-initiated</strong>. When you tap <strong>Scan &amp; pair</strong> in Settings, Android may ask for <strong>Nearby devices</strong> (Bluetooth scan and connect) permission so the app can find your watch. You can decline; the rest of Tabata Core still works without a paired watch. While a workout runs, companion timer updates may continue locally over Bluetooth when the app is in the background (for example alongside the optional workout notification)—still only between your phone and watch.</p>
   <p>If you accept a StopWatch firmware update, the app sends a firmware file that is bundled in the app to that watch over Bluetooth. The file is not your workout data, and it is not sent to us. The app does not control the watch beyond the sync commands and the firmware update you start.</p>
+  <p><strong>Watch left-behind alert (optional, off by default).</strong> If you turn on <strong>Alert if I leave the watch behind</strong> in Settings, Android asks you once to link your StopWatch to the app. The phone then listens for your watch's Bluetooth signal, also when the app is closed, and shows an alert with sound if the signal is lost. The app only checks whether that one watch is in range. It does not use this for location and does not record where you are. The watch's Bluetooth address, the distance you pick (&ldquo;Ring when&rdquo;) and the alert state stay on your device and are not sent to us. Turn the switch off to stop it.</p>
 
   <h3>3.4 Heart-rate monitor (optional)</h3>
   <p>If you enable <strong>Heart rate</strong> in Settings and pair a compatible BLE chest strap or band (standard Heart Rate profile), the app may:</p>
@@ -112,10 +113,10 @@
     <li><strong>Vibration:</strong> optional haptic feedback on button taps when enabled in Settings.</li>
     <li><strong>Screen wake lock:</strong> keeps the screen on during an active workout so the timer stays visible.</li>
     <li><strong>Reaction mode (optional):</strong> changes screen colours during work intervals on a timer you configure; display only on your device.</li>
-    <li><strong>Notifications (optional):</strong> an ongoing workout notification while a session runs in the background, showing phase and countdown generated on your device, and optional local reminders for a weekly plan. On Android 13+, the system may ask you to <strong>allow notifications</strong>. On some Android versions the workout notification may appear as a live update. A foreground service may run while the notification is active so timing and optional StopWatch companion sync stay reliable when the app is not in the foreground.</li>
+    <li><strong>Notifications (optional):</strong> an ongoing workout notification while a session runs in the background, showing phase and countdown generated on your device, optional local reminders for a weekly plan, and, if you turn on the watch left-behind alert, a quiet &ldquo;Watch guard on&rdquo; notification and an alert when your watch is out of range. On Android 13+, the system may ask you to <strong>allow notifications</strong>. On some Android versions the workout notification may appear as a live update. A foreground service may run while the notification is active so timing and optional StopWatch companion sync stay reliable when the app is not in the foreground.</li>
     <li><strong>Phone-call pause (optional):</strong> if enabled, the app may pause when Android reports ringtone or in-call audio mode. The app uses <strong>audio mode only</strong> and does <strong>not</strong> read your phone number, call log, or contacts.</li>
     <li><strong>Screen dimming (optional):</strong> reduces brightness during Tabata workouts until you tap to brighten; preference stored locally.</li>
-    <li><strong>Bluetooth / Nearby devices (optional):</strong> scan for and connect to a Tabata Core StopWatch for companion sync when you choose Scan &amp; pair. Not used for location, advertising, or discovering unrelated devices beyond compatible StopWatch hardware.</li>
+    <li><strong>Bluetooth / Nearby devices (optional):</strong> scan for and connect to a Tabata Core StopWatch for companion sync when you choose Scan &amp; pair. Not used for location, advertising, or discovering unrelated devices beyond compatible StopWatch hardware. If you turn on the watch left-behind alert, the app also listens in the background for your linked StopWatch only, to tell you when it is out of range.</li>
     <li><strong>Internet (optional):</strong> download public online plans and exercise how-to images from GitHub when you choose those features; no upload of your workout data to us.</li>
   </ul>
 
@@ -127,6 +128,7 @@
     <li><strong>Post notifications</strong> (and, on supported devices, promoted notifications) — optional background workout notification</li>
     <li><strong>Foreground service</strong> — reliable workout notification while the app is in the background</li>
     <li><strong>Bluetooth scan and connect</strong> (Android 12+, shown as Nearby devices) — optional Tabata Core StopWatch companion sync; declared in the app manifest as <strong>not used for location</strong></li>
+    <li><strong>Observe companion device presence</strong> — optional watch left-behind alert, so Android can tell the app when your linked StopWatch comes into or goes out of range</li>
   </ul>
   <p>The app does <strong>not</strong> request access to your contacts, photo gallery, precise location, microphone, or camera for its core features.</p>
   <p><strong>Google Play Data safety:</strong> workout and settings data stay on your device; the paired watch identifier is stored locally for reconnect and is <strong>not shared with us or third parties</strong>. Bluetooth sync does not send workout data to developer servers.</p>
